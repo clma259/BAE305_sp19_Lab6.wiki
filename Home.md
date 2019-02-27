@@ -3,9 +3,11 @@
 # By: Whitney Phelps, Cameron Magolan, & Katie Ricciardi
 
 # Summary
+The point of this lab was to code the Arduino and get the additional components, such as an actuator, width modulation pulse, and line sensors, to be controlled and move in a specific way. Actuators are a type of motor that is responsible for moving a system. 
 
-Lab goal; summary of work performed; summary of outcome
-Lab 1 will be somewhat different since this is an introduction to the equipment.
+Width Modulation Pulse width modulation (PWM) is a means for generating an analog signal from a digital code. A PWM output consists of a series of alternating high and low signals, with the “on” and “off” durations being varied to modify the signal’s duty cycle. 
+
+The line sensors are active sensors and not a simple system. They incorporate an infrared light source and a detector. They differentiate between the black electrical tape and white tile floors by the reflectance from that light source. 
 
 # Materials
 List materials used in the lab (not the testing equipment, but that used to build the lab project)
@@ -35,4 +37,3 @@ What are your results?
 
 # Discussion
 Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
-
