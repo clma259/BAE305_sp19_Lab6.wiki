@@ -63,26 +63,13 @@ _Disclaimer:_ The robot should have been set up in Lab 2. Make sure the wires fo
 
 # Test Results
 
-## Part 1:		
-Light Source	S-Driver (Volts)	S-Pass(Volts)
-ambient light	   4.653	             4.681
-flashlight	   4.593	             4.693
-covered        	   0.216	             0.272
+<a href="url"><img src="https://raw.githubusercontent.com/clma259/BAE305_sp19_Lab6/master/Cap1.JPG" align="center" height="400"  ></a>
 
-## Part 3:	left	right
-Light Source	S-Driver (Volts)	S-Pass(Volts)
-White tile	    3.71	             3.77
-Black line	    4.62	             4.65
+<a href="url"><img src="https://raw.githubusercontent.com/clma259/BAE305_sp19_Lab6/master/Cap1.JPG" align="center" height="400"  ></a>
 
-## Travel times
-Travel 10ft	
-Speed 	Time (sec)
-255	5.16
-255	5.12
-170	8.58
-170	8.61
-90	17.79
-90	16.96
+<a href="url"><img src="https://raw.githubusercontent.com/clma259/BAE305_sp19_Lab6/master/Cap1.JPG" align="center" height="400"  ></a>
+
+
 
 # Discussion
 Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
