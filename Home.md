@@ -12,6 +12,7 @@ The line sensors are active sensors and not a simple system. They incorporate an
 # Materials
 - Robot Constructed in Lab 2 (see Lab 2 for specifics)
 - Black Electrical Tape (Placed on white tiles)
+- Micro USB
 
 # Assembly Procedures
 _Disclaimer:_ The robot should have been set up in Lab 2. Make sure the wires follow the wiring diagram pictured in Lab 2. 
@@ -56,19 +57,32 @@ _Disclaimer:_ The robot should have been set up in Lab 2. Make sure the wires fo
 - Stopwatch
 
 # Test Procedures
-How did you test the system to get your results
-
-
-
-
-
 - We used this code and modified it (by changing the analogWrite(PWMA, _) command) to test how long it took our robot to travel ten feet at the three varying speeds. 
 
 <a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab6/blob/master/Screen%20Shot%202019-02-21%20at%204.20.45%20PM.png" align="center" height="400"  ></a>
 
 # Test Results
-What are your results?
 
+## Part 1:		
+Light Source	S-Driver (Volts)	S-Pass(Volts)
+ambient light	   4.653	             4.681
+flashlight	   4.593	             4.693
+covered        	   0.216	             0.272
+
+## Part 3:	left	right
+Light Source	S-Driver (Volts)	S-Pass(Volts)
+White tile	    3.71	             3.77
+Black line	    4.62	             4.65
+
+## Travel times
+Travel 10ft	
+Speed 	Time (sec)
+255	5.16
+255	5.12
+170	8.58
+170	8.61
+90	17.79
+90	16.96
 
 # Discussion
 Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
