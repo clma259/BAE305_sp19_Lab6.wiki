@@ -25,29 +25,33 @@ _Disclaimer:_ The robot should have been set up in Lab 2. Make sure the wires fo
 
 <a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab6/blob/master/Screen%20Shot%202019-02-21%20at%203.24.19%20PM.png" align="center" height="400"  ></a>
 
-<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab6/blob/master/Screen%20Shot%202019-02-21%20at%203.24.36%20PM.png" align="center" height="400"  ></a>
+<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab6/blob/master/Screen%20Shot%202019-02-21%20at%203.24.36%20PM.png" align="center" height="300"  ></a>
 
 ### Part 2: Motor Control
 
 1. Write a code to move the bot forward at three different speeds.
 - Our code initializes and then has three different speeds (fast, medium, slow @ 255, 170, 90 respectively). This code runs each speed for two seconds then stops the motors for two seconds before starting again. 
-<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab6/blob/master/Screen%20Shot%202019-02-21%20at%204.20.30%20PM.png" align="center" height="400"  ></a>
+
+<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab6/blob/master/Screen%20Shot%202019-02-21%20at%204.20.30%20PM.png" align="center" height="350"  ></a>
 <a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab6/blob/master/Screen%20Shot%202019-02-21%20at%204.20.38%20PM.png" align="center" height="400"  ></a>
 
 2. Make the robot drive in a square. This code has the same initializing as above, but the loop is slightly different. It runs both wheels at full speed for one second, then slows the left one down dramatically for 0.35 seconds to allow the robot to pivot on its left wheel, thus turning. It repeats this loop indefinitely moving around in a square to the left. If you wanted to turn the other direction, you could switch the analogWrite commands near the bottom of the script to have (PWMA, 255) and (PWMB, 25). 
 
-<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab6/blob/master/Screen%20Shot%202019-02-21%20at%204.33.55%20PM.png" align="center" height="400"  ></a>
+<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab6/blob/master/Screen%20Shot%202019-02-21%20at%204.33.55%20PM.png" align="center" height="420"  ></a>
 
 3. Have the robot travel 10 feet forward and then backwards ten feet using the data collected on speeds. (See data in results). Again, the code initialization is the same as before. At max speed (255), it takes our robot about 5.2 seconds to travel 10 feet, thus our delay was set for 5200. 
 
 <a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab6/blob/master/Screen%20Shot%202019-02-21%20at%204.47.08%20PM.png" align="center" height="400"  ></a>
 
 4. Develop code to have the robot drive straight until it drives over a piece of electrical tape. We used the medium speed in order to make sure we didn't overshoot the tape. Once the motors turn off, we have ten seconds to manually power off the robot before it runs the loop again.
-<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab6/blob/master/Capture.PNG" align="center" height="400"  ></a>
+
+<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab6/blob/master/Capture.PNG" align="center" height="480"  ></a>
 
 
 # Test Equipment
 - Arduino IDE
+- Laptop
+
 List multimeters and other equipment used for testing and creating results.
 
 
@@ -59,6 +63,7 @@ How did you test the system to get your results
 
 
 - We used this code and modified it (by changing the analogWrite(PWMA, _) command) to test how long it took our robot to travel ten feet at the three varying speeds. 
+
 <a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab6/blob/master/Screen%20Shot%202019-02-21%20at%204.20.45%20PM.png" align="center" height="400"  ></a>
 
 # Test Results
