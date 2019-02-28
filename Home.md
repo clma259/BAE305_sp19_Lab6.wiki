@@ -10,20 +10,31 @@ Width Modulation Pulse width modulation (PWM) is a means for generating an analo
 The line sensors are active sensors and not a simple system. They incorporate an infrared light source and a detector. They differentiate between the black electrical tape and white tile floors by the reflectance from that light source. 
 
 # Materials
-List materials used in the lab (not the testing equipment, but that used to build the lab project)
+- Robot Constructed in Lab 2 (see Lab 2 for specifics)
 
 # Assembly Procedures
+_Disclaimer:_ The robot should have been set up in Lab 2. Make sure the wires follow the wiring diagram pictured in Lab 2. 
 
-Provide basic summary of steps performed in lab (Do not copy and paste from lab assignment.) The important part here is to provide detail that you had to develop in the lab which will be more important in later labs.
-You must include Schematics, Engineering Drawings, and Programming if appropriate in this section.
-1. This is step 1.
-2. This is step 2.
-3. This is step 3.
-I am now including an image as an example: 
-![](https://github.com/joedvorak/BAE305-Sp19-Lab1/blob/master/Repository%20Creation.png)
+### Part 1
+1. Write a script to read both light sensors and display them on the serial monitor in separate columns. (Our script converts to display voltages 0-5V). 
+
+<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab6/blob/master/Screen%20Shot%202019-02-21%20at%202.59.39%20PM.png" align="center" height="400"  ></a>
+
+2. Modify this code to display an "x" before the sensor value if the sensor is over the tape and an "O" if it is not. Our cutoff value was approximately 4.5V.
+
+<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab6/blob/master/Screen%20Shot%202019-02-21%20at%203.24.19%20PM.png" align="center" height="400"  ></a>
+
+<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab6/blob/master/Screen%20Shot%202019-02-21%20at%203.24.36%20PM.png" align="center" height="400"  ></a>
+
+### Part 2
+1. 
+
+
+
 
 
 # Test Equipment
+- Arduino IDE
 List multimeters and other equipment used for testing and creating results.
 
 
