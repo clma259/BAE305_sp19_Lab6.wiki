@@ -69,6 +69,8 @@ _Disclaimer:_ The robot should have been set up in Lab 2. Make sure the wires fo
 
 <a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab6/blob/master/Cap3.JPG" align="center" height="170"  ></a>
 
+* minimum  speed 15 for the wheels to spin, needed to be around 35 to move the robot on the ground
+
 
 
 # Discussion
