@@ -42,9 +42,8 @@ _Disclaimer:_ The robot should have been set up in Lab 2. Make sure the wires fo
 
 <a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab6/blob/master/Screen%20Shot%202019-02-21%20at%204.47.08%20PM.png" align="center" height="400"  ></a>
 
-4. Develop code to have the robot drive straight until it drives over a piece of electrical tape. We were given a distance estimate of about 5 feet therefore the delay in the program is no more than 5 seconds (half the amount of time to travel at the medium speed). We didn't want to run the robot too quickly and overshoot the line. 
-
-<a href="url"><img src="     " align="center" height="400"  ></a>
+4. Develop code to have the robot drive straight until it drives over a piece of electrical tape. We used the medium speed in order to make sure we didn't overshoot the tape. Once the motors turn off, we have ten seconds to manually power off the robot before it runs the loop again.
+<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab6/blob/master/Capture.PNG" align="center" height="400"  ></a>
 
 
 # Test Equipment
