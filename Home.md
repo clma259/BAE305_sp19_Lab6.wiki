@@ -63,11 +63,11 @@ _Disclaimer:_ The robot should have been set up in Lab 2. Make sure the wires fo
 
 # Test Results
 
-<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab6/blob/master/Cap1.JPG" align="center" height="200"  ></a>
+<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab6/blob/master/Cap1.JPG" align="center" height="110"  ></a>
 
-<a href="url"><img src="https://raw.githubusercontent.com/clma259/BAE305_sp19_Lab6/master/Cap2.JPG" align="center" height="200"  ></a>
+<a href="url"><img src="https://raw.githubusercontent.com/clma259/BAE305_sp19_Lab6/master/Cap2.JPG" align="center" height="90"  ></a>
 
-<a href="url"><img src="https://raw.githubusercontent.com/clma259/BAE305_sp19_Lab6/master/Cap1.JPG" align="center" height="200"  ></a>
+<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab6/blob/master/Cap3.JPG" align="center" height="170"  ></a>
 
 
 
