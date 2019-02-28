@@ -11,6 +11,7 @@ The line sensors are active sensors and not a simple system. They incorporate an
 
 # Materials
 - Robot Constructed in Lab 2 (see Lab 2 for specifics)
+- Black Electrical Tape (Placed on white tiles)
 
 # Assembly Procedures
 _Disclaimer:_ The robot should have been set up in Lab 2. Make sure the wires follow the wiring diagram pictured in Lab 2. 
@@ -51,9 +52,8 @@ _Disclaimer:_ The robot should have been set up in Lab 2. Make sure the wires fo
 # Test Equipment
 - Arduino IDE
 - Laptop
-
-List multimeters and other equipment used for testing and creating results.
-
+- Fluke Multimeter
+- Stopwatch
 
 # Test Procedures
 How did you test the system to get your results
