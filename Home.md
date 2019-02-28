@@ -36,15 +36,15 @@ _Disclaimer:_ The robot should have been set up in Lab 2. Make sure the wires fo
 
 2. Make the robot drive in a square. This code has the same initializing as above, but the loop is slightly different. It runs both wheels at full speed for one second, then slows the left one down dramatically for 0.35 seconds to allow the robot to pivot on its left wheel, thus turning. It repeats this loop indefinitely moving around in a square to the left. If you wanted to turn the other direction, you could switch the analogWrite commands near the bottom of the script to have (PWMA, 255) and (PWMB, 25). 
 
-<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab6/blob/master/Screen%20Shot%202019-02-21%20at%204.33.55%20PM.png " align="center" height="400"  ></a>
+<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab6/blob/master/Screen%20Shot%202019-02-21%20at%204.33.55%20PM.png" align="center" height="400"  ></a>
 
 3. Have the robot travel 10 feet forward and then backwards ten feet using the data collected on speeds. (See data in results). Again, the code initialization is the same as before. At max speed (255), it takes our robot about 5.2 seconds to travel 10 feet, thus our delay was set for 5200. 
 
-<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab6/blob/master/Screen%20Shot%202019-02-21%20at%204.47.08%20PM.png " align="center" height="400"  ></a>
+<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab6/blob/master/Screen%20Shot%202019-02-21%20at%204.47.08%20PM.png" align="center" height="400"  ></a>
 
 4. Develop code to have the robot drive straight until it drives over a piece of electrical tape. We were given a distance estimate of about 5 feet therefore the delay in the program is no more than 5 seconds (half the amount of time to travel at the medium speed). We didn't want to run the robot too quickly and overshoot the line. 
 
-<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab6/blob/master/Screen%20Shot%202019-02-21%20at%204.47.08%20PM.png " align="center" height="400"  ></a>
+<a href="url"><img src="     " align="center" height="400"  ></a>
 
 
 # Test Equipment
