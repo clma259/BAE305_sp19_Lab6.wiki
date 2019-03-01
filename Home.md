@@ -3,11 +3,7 @@
 # By: Whitney Phelps, Cameron Magolan, & Katie Ricciardi
 
 # Summary
-The point of this lab was to code the Arduino and get the additional components, such as an actuator, width modulation pulse, and line sensors, to be controlled and move in a specific way. Actuators are a type of motor that is responsible for moving a system. 
-
-Width Modulation Pulse width modulation (PWM) is a means for generating an analog signal from a digital code. A PWM output consists of a series of alternating high and low signals, with the “on” and “off” durations being varied to modify the signal’s duty cycle. 
-
-The line sensors are active sensors and not a simple system. They incorporate an infrared light source and a detector. They differentiate between the black electrical tape and white tile floors by the reflectance from that light source. 
+The point of this lab was to code the Arduino and get the additional components, such as an actuator, width modulation pulse, and line sensors, to be controlled and move in a specific way. Actuators are a type of motor that is responsible for moving a system. Width Modulation Pulse width modulation (PWM) is a means for generating an analog signal from a digital code. The line sensors incorporate an infrared light source and a detector and then differentiate between the black electrical tape and white tile floors by the reflectance from that light source. We put all these systems together on our robot to find how much voltage was needed to make the robot move, and then how fast it took the robot to move ten feet. We first found that ambient light and holding a flash light up to the sensors required the most voltage. We also found that it took more on the black tape than the while tile for the robot to move. Finally, we discovered that going at a speed of 255 it took about 5.14 seconds to travel 10 feet, at speed 170 it took about 8.6 seconds, and at speed 90 about 17.25 seconds. 
 
 # Materials
 - Robot Constructed in Lab 2 (see Lab 2 for specifics)
@@ -75,7 +71,7 @@ Also in Part 3, we took multiple trials of the car driving for ten feet and time
 
 <a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab6/blob/master/Cap3.JPG" align="center" height="170"  ></a>
 
-During this entire process we found that the minimum speed for the wheels to spin was 15, and the speed needed to be 35 to propel the robot on the ground.
+During this entire process, we found that the minimum speed for the wheels to spin was 15, and the speed needed to be 35 to propel the robot on the ground.
 
 
 # Discussion
