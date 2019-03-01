@@ -53,9 +53,11 @@ _Disclaimer:_ The robot should have been set up in Lab 2. Make sure the wires fo
 - Stopwatch
 
 # Test Procedures
-- We used this code and modified it (by changing the analogWrite(PWMA, _) command) to test how long it took our robot to travel ten feet at the three varying speeds. 
+- We used and modified the following code (by changing the analogWrite(PWMA, _) command) to test how long it took our robot to travel ten feet at the three varying speeds.
 
-<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab6/blob/master/Screen%20Shot%202019-02-21%20at%204.20.45%20PM.png" align="center" height="400"  ></a>
+<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab6/blob/master/Screen%20Shot%202019-02-21%20at%204.20.45%20PM.png" align="center" height="400"  ></a>  
+
+Much of our testing was simply making various trial runs using the coding from Parts 1-3 outlined in Assembly Procedures. After multiple tests the bot ran accordingly and the data from the tests are recorded in Test results. 
 
 # Test Results
 
