@@ -78,5 +78,5 @@ During this entire process, we found that the minimum speed for the wheels to sp
 For part 1 we used public Arduino code so that made this part of lab easier to start and modify since a majority of the code was already made. For the second part, we had trouble figuring out which speed was needed to make the robot move. Once that was determined we played around with other speeds to use for our medium and high speed that wouldn't go too fast but would be good speeds for acquiring out data.   
   
 For Part 2:  
-Question: What is the minimum output for the robot to move forward?
+Question: What is the minimum output for the robot to move forward?   
 The minimum output speed for the robot to move was 15. 
