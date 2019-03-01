@@ -53,7 +53,12 @@ _Disclaimer:_ The robot should have been set up in Lab 2. Make sure the wires fo
 - Stopwatch
 
 # Test Procedures
-We used and modified the following code (by changing the analogWrite(PWMA, _) command) to test how long it took our robot to travel ten feet at the three varying speeds.
+In part two we found the voltage across each sensor using the multimeter placed in parallel with the sensor. We took three separate measurements for each sensor.
+
+In part 3 we used the multimeter again to find the voltage across each sensor while it was on the tape and while it was on the white tile. 
+
+ 
+Finally, We used and modified the following code (by changing the analogWrite(PWMA, _) command) to test how long it took our robot to travel ten feet at the three varying speeds using 10 floor tiles and a stopwatch.
 
 <a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab6/blob/master/Screen%20Shot%202019-02-21%20at%204.20.45%20PM.png" align="center" height="400"  ></a>  
 
@@ -65,7 +70,7 @@ In Part 2, we found how much voltage our system sends to the motor based on if t
    
 <a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab6/blob/master/Cap1.JPG" align="center" height="110"  ></a>  
 
-In Part 3, we found the voltage sent to the motors when the drivor sensors read white tile or black tile.
+In Part 3, we found the voltage sent to the motors when the driver sensors read white tile or black tile.
 
 <a href="url"><img src="https://raw.githubusercontent.com/clma259/BAE305_sp19_Lab6/master/Cap2.JPG" align="center" height="90"  ></a>
 
