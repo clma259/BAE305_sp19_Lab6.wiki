@@ -63,14 +63,19 @@ _Disclaimer:_ The robot should have been set up in Lab 2. Make sure the wires fo
 
 # Test Results
 
-<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab6/blob/master/Cap1.JPG" align="center" height="110"  ></a>
+In Part 2, we found how much voltage our system sends to the motor based on if the driver sensors read ambient light, a flashlight, or are covered.  
+   
+<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab6/blob/master/Cap1.JPG" align="center" height="110"  ></a>  
+
+In Part 3, we found the voltage sent to the motors when the drivor sensors read white tile or black tile.
 
 <a href="url"><img src="https://raw.githubusercontent.com/clma259/BAE305_sp19_Lab6/master/Cap2.JPG" align="center" height="90"  ></a>
 
+Also in Part 3, we took multiple trials of the car driving for ten feet and timed how long it took to cover the distance.
+
 <a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab6/blob/master/Cap3.JPG" align="center" height="170"  ></a>
 
-* minimum  speed 15 for the wheels to spin, needed to be around 35 to move the robot on the ground
-
+During this entire process we found that the minimum speed for the wheels to spin was 15, and the speed needed to be 35 to propel the robot on the ground.
 
 
 # Discussion
